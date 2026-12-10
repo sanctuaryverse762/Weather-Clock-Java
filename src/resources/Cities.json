@@ -1,0 +1,16 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "Thành phố Hồ Chí Minh",
+      "latitude": 10.823099,
+      "longitude": 106.629662
+    },
+    {
+      "id": 2,
+      "name": "Bắc Kinh",
+      "latitude": 39.904202,
+      "longitude": 116.407394
+    }
+  ]
+}
