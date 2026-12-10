@@ -2,15 +2,63 @@
   "cities": [
     {
       "id": 1,
-      "name": "Thành phố Hồ Chí Minh",
-      "latitude": 10.823099,
-      "longitude": 106.629662
+      "city_name": "Thành phố Hồ Chí Minh",
+      "city_latitude": 10.823099,
+      "city_longitude": 106.629662
     },
     {
       "id": 2,
-      "name": "Bắc Kinh",
-      "latitude": 39.904202,
-      "longitude": 116.407394
+      "city_name": "Bắc Kinh",
+      "city_latitude": 39.904202,
+      "city_longitude": 116.407394
+    },
+    {
+      "id": 3,
+      "city_name": "London",
+      "city_latitude": 51.507351,
+      "city_longitude": -0.127758
+    },
+    {
+      "id": 4,
+      "city_name": "Moscow",
+      "city_latitude": 55.755825,
+      "city_longitude": 37.617298
+    },
+    {
+      "id": 5,
+      "city_name": "Cairo",
+      "city_latitude": 30.044420,
+      "city_longitude": 31.235712
+    },
+    {
+      "id": 6,
+      "city_name": "Pretoria",
+      "city_latitude": -25.747868,
+      "city_longitude": 28.229271
+    },
+    {
+      "id": 7,
+      "city_name": "Washington D.C",
+      "city_latitude": 38.895000,
+      "city_longitude": -77.036667
+    },
+    {
+      "id": 8,
+      "city_name": "Brasília",
+      "city_latitude": -15.793889,
+      "city_longitude": -47.882778
+    },
+    {
+      "id": 9,
+      "city_name": "Canberra",
+      "city_latitude": -35.293056,
+      "city_longitude": 149.126944
+    },
+    {
+      "id": 10,
+      "city_name": "Wellington",
+      "city_latitude": -41.288889,
+      "city_longitude": 174.777222
     }
   ]
 }
